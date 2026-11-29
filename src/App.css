@@ -1,0 +1,30 @@
+:root {
+    font-size: 10px;
+
+    --bg-primary: #F6F4EE;
+    --text-black-primary: #292D25;
+    --text-black-secondary: #737366;
+    --text-white-primary: #FFFFFF;
+    --link-primary: #A4482D;
+}
+
+body {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 1.6rem;
+    font-weight: 400;
+    letter-spacing: 0;
+    line-height: 1.5;
+    color: var(--text-black-primary);
+}
+
+body[data-color="white"] {
+    background-color: var(--bg-primary);
+}
+
+* {
+    box-sizing: border-box;
+}
+a {
+    color: var(--text-black-primary);
+    text-decoration: none;
+}

@@ -1,0 +1,15 @@
+/* Container */
+.container {
+    max-width: 1328px;
+    padding: 0 24px;
+    margin: 0 auto;
+}
+
+/* Headings start */
+.heading-two {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 4rem;
+    line-height: 1;
+    width: fit-content;
+}
+/* Headings end */
