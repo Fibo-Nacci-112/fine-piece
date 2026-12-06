@@ -43,13 +43,13 @@ function Home() {
                     }}
                     >
                     <SwiperSlide>
-                        <img src="src/assets/home-page/mv_bg_01.png" alt="01 / 03 — THE GATHER COLLECTION" />
+                        <img src="./src/assets/home-page/mv_bg_01.png" alt="01 / 03 — THE GATHER COLLECTION" />
                     </SwiperSlide>
                     <SwiperSlide>
-                        <img src="src/assets/home-page/mv_bg_02.png" alt="02 / 03 — THE GATHER COLLECTION" />
+                        <img src="./src/assets/home-page/mv_bg_02.png" alt="02 / 03 — THE GATHER COLLECTION" />
                     </SwiperSlide>
                     <SwiperSlide>
-                        <img src="src/assets/home-page/mv_bg_03.png" alt="03 / 03 — THE GATHER COLLECTION" />
+                        <img src="./src/assets/home-page/mv_bg_03.png" alt="03 / 03 — THE GATHER COLLECTION" />
                     </SwiperSlide>
                 </Swiper>
             </div>
@@ -89,17 +89,17 @@ function Home() {
                 </div>
                 <div className="products-grid">
                     <a href='#' className="product-card">
-                        <img src="src/assets/products/arc_longue_chair.png" className="product-card-image" alt="Arc Longue Chair" />
+                        <img src="./src/assets/products/arc_longue_chair.png" className="product-card-image" alt="Arc Longue Chair" />
                         <p className="product-label">Arc lounge chair</p>
                         <span className='product-desc'>Seating / Solid oak</span>
                     </a>
                     <a href='#' className="product-card">
-                        <img src="src/assets/products/gather_dining_table.png" className="product-card-image" alt="Arc Longue Chair" />
+                        <img src="./src/assets/products/gather_dining_table.png" className="product-card-image" alt="Arc Longue Chair" />
                         <p className="product-label">Gather dining table</p>
                         <span className='product-desc'>Tables / Solid oak</span>
                     </a>
                     <a href='#' className="product-card">
-                        <img src="src/assets/products/line_sideboard.png" className="product-card-image" alt="Arc Longue Chair" />
+                        <img src="./src/assets/products/line_sideboard.png" className="product-card-image" alt="Arc Longue Chair" />
                         <p className="product-label">Line sideboard</p>
                         <span className="product-desc">Storage / Walnut</span>
                     </a>
