@@ -10,9 +10,9 @@ import './home.css'
 import "swiper/css";
 
 // images
-import mvBg01 from '../assets/home-page/mv_bg_01.png';
-import mvBg02 from '../assets/home-page/mv_bg_02.png';
-import mvBg03 from '../assets/home-page/mv_bg_03.png';
+import mvBg01 from '../../public/home-page/mv_bg_01.png';
+import mvBg02 from '../../public/home-page/mv_bg_02.png';
+import mvBg03 from '../../public/home-page/mv_bg_03.png';
 
 function Home() {
     const faqItems: AccordionItemData[] = [
