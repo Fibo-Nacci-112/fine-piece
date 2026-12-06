@@ -1,3 +1,4 @@
+
 /* MV start */
 .mv-sect {
     min-height: 540px;
@@ -98,10 +99,13 @@
 }
 /* MV end */
 
-/* Products section start */
-.products-sect {
+/* Section common */
+.sect-padding {
     padding: 48px 0;
 }
+/* Section common */
+
+/* Products section start */
 
 .small-txt-before-htwo {
     font-family: "DM Sans", sans-serif;
@@ -183,3 +187,9 @@
     color: var(--text-black-secondary);
 }
 /* Products section start */
+
+/* FAQ section start */
+.faq-para {
+    margin: 22px 0 32px;
+}
+/* FAQ section end */

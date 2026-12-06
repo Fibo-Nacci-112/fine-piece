@@ -5,6 +5,14 @@
     margin: 0 auto;
 }
 
+/* Heaing eyebrow start */
+.heading-eyebrow {
+    font-family: "DM Sans", sans-serif;
+    font-size: 1rem;
+    margin-bottom: 13px;
+}
+/* Heaing eyebrow end */
+
 /* Headings start */
 .heading-two {
     font-family: "Cormorant Garamond", serif;

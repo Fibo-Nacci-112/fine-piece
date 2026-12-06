@@ -1,29 +1,26 @@
-
+import { BrowserRouter, Routes, Route } from 'react-router';
+import Header from './components/Header';
+import Home from './pages/Home';
 import './App.css';
-import './components/components.css'
-import { BrowserRouter, Routes, Route, Link } from "react-router";
-import Home from './pages/Home.tsx'
+import './components/components.css';
+
+// import Products from './pages/Products';
+// import Contact from './pages/Contact';
+// import NotFound from './pages/NotFound';
 
 function App() {
-
   return (
-    <>
     <BrowserRouter>
-      <nav>
-        <Link to="/">Home</Link>
-        <Link to="/products">Products</Link>
-        <Link to="/contact">Contact</Link>
-      </nav>
+      <Header />
 
       <Routes>
         <Route path="/" element={<Home />} />
-        {/* <Route path="/products" element={<Products />} />
-        <Route path="/Contact" element={<Contact />} />
-        <Route path="*" element={<NotFound />} /> */}
+        {/* <Route path="/products" element={<Products />} /> */}
+        {/* <Route path="/contact" element={<Contact />} /> */}
+        {/* <Route path="*" element={<NotFound />} /> */}
       </Routes>
     </BrowserRouter>
-    </>
-  )
+  );
 }
 
 export default App;
