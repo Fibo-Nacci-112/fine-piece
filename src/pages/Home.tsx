@@ -9,6 +9,11 @@ import { Autoplay } from "swiper/modules";
 import './home.css'
 import "swiper/css";
 
+// images
+import mvBg01 from '../assets/home-page/mv_bg_01.png';
+import mvBg02 from '../assets/home-page/mv_bg_02.png';
+import mvBg03 from '../assets/home-page/mv_bg_03.png';
+
 function Home() {
     const faqItems: AccordionItemData[] = [
         {
@@ -43,13 +48,15 @@ function Home() {
                     }}
                     >
                     <SwiperSlide>
-                        <img src="./src/assets/home-page/mv_bg_01.png" alt="01 / 03 — THE GATHER COLLECTION" />
+                        <img src={mvBg01} alt="01 / 03 — THE GATHER COLLECTION" />
                     </SwiperSlide>
                     <SwiperSlide>
                         <img src="./src/assets/home-page/mv_bg_02.png" alt="02 / 03 — THE GATHER COLLECTION" />
+                        <img src={mvBg02} alt="02 / 03 — THE GATHER COLLECTION" />
                     </SwiperSlide>
                     <SwiperSlide>
                         <img src="./src/assets/home-page/mv_bg_03.png" alt="03 / 03 — THE GATHER COLLECTION" />
+                        <img src={mvBg03} alt="03 / 03 — THE GATHER COLLECTION" />
                     </SwiperSlide>
                 </Swiper>
             </div>
