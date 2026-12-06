@@ -13,6 +13,9 @@ import "swiper/css";
 import mvBg01 from '../../public/home-page/mv_bg_01.png';
 import mvBg02 from '../../public/home-page/mv_bg_02.png';
 import mvBg03 from '../../public/home-page/mv_bg_03.png';
+import piece1 from '../../public/products/arc_longue_chair.png'
+import piece2 from '../../public/products/gather_dining_table.png'
+import piece3 from '../../public/products/line_sideboard.png'
 
 function Home() {
     const faqItems: AccordionItemData[] = [
@@ -51,11 +54,9 @@ function Home() {
                         <img src={mvBg01} alt="01 / 03 — THE GATHER COLLECTION" />
                     </SwiperSlide>
                     <SwiperSlide>
-                        <img src="./src/assets/home-page/mv_bg_02.png" alt="02 / 03 — THE GATHER COLLECTION" />
                         <img src={mvBg02} alt="02 / 03 — THE GATHER COLLECTION" />
                     </SwiperSlide>
                     <SwiperSlide>
-                        <img src="./src/assets/home-page/mv_bg_03.png" alt="03 / 03 — THE GATHER COLLECTION" />
                         <img src={mvBg03} alt="03 / 03 — THE GATHER COLLECTION" />
                     </SwiperSlide>
                 </Swiper>
@@ -96,17 +97,17 @@ function Home() {
                 </div>
                 <div className="products-grid">
                     <a href='#' className="product-card">
-                        <img src="./src/assets/products/arc_longue_chair.png" className="product-card-image" alt="Arc Longue Chair" />
+                        <img src={piece1} className="product-card-image" alt="Arc Longue Chair" />
                         <p className="product-label">Arc lounge chair</p>
                         <span className='product-desc'>Seating / Solid oak</span>
                     </a>
                     <a href='#' className="product-card">
-                        <img src="./src/assets/products/gather_dining_table.png" className="product-card-image" alt="Arc Longue Chair" />
+                        <img src={piece2} className="product-card-image" alt="Gather dining table" />
                         <p className="product-label">Gather dining table</p>
                         <span className='product-desc'>Tables / Solid oak</span>
                     </a>
                     <a href='#' className="product-card">
-                        <img src="./src/assets/products/line_sideboard.png" className="product-card-image" alt="Arc Longue Chair" />
+                        <img src={piece3} className="product-card-image" alt="Line sideboard" />
                         <p className="product-label">Line sideboard</p>
                         <span className="product-desc">Storage / Walnut</span>
                     </a>
