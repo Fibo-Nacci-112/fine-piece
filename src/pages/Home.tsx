@@ -1,5 +1,5 @@
 
-
+import { Link } from "react-router";
 import Container from '../components/Container.tsx';
 import HeadingEyebrow from '../components/HeadingEyebrow.tsx'
 import HeadingTwo from '../components/HeadingTwo.tsx';
@@ -75,7 +75,7 @@ function Home() {
                             Considered pieces, made by hand. Bringing warmth, character and a
                             little more meaning to your everyday.
                         </p>
-                        <a href="#" className="mv-btn">Explore the collection</a>
+                        <a href="#" className="common-btn mv-btn">Explore the collection</a>
                     </div>
                     <div className="mv-bottom">
                         <p className="mv-bottom-eyebrow">DESIGNED WITH INTENTION. MADE TO LAST.</p>
@@ -93,7 +93,7 @@ function Home() {
                 <HeadingEyebrow>SELECTED WORKS / 2025</HeadingEyebrow>
                 <div className="products-ttl-flex">
                     <HeadingTwo>A few things we’ve made.</HeadingTwo>
-                    <a href="#" className="view-all-btn">View all pieces</a>
+                    <Link to="/produts" className="common-link">View all pieces</Link>
                 </div>
                 <div className="products-grid">
                     <a href='#' className="product-card">
@@ -117,16 +117,40 @@ function Home() {
         </section>
         {/* Products Section end */}
 
+        {/* Space Section start */}
+        <section className="space-sect sect-padding silver-bg">
+            <Container>
+                <HeadingEyebrow>04 / MADE FOR YOUR SPACE</HeadingEyebrow>
+                <HeadingTwo>A considered fit.<br></br> A home that feels like you.</HeadingTwo>
+                <h3 className="space-small-ttl">Not sure where to begin?</h3>
+                <p className="space-para">Start with your room, your routines and the pieces you love. We’ll talk through proportions, materials and the details that make a space feel personal.</p>
+                <Link to="/contact" className="common-link">Bring your ideas to the conversation</Link>
+            </Container>
+        </section>
+        {/* Space Section end */}
+
         {/* FAQ Section start */}
         <section className="faq-sect sect-padding">
             <Container>
                 <HeadingEyebrow>05 / LIVING WITH FINE PIECE</HeadingEyebrow>
-                <HeadingTwo>Have a piece in mind?</HeadingTwo>
+                <HeadingTwo>Made to last.<br></br>Cared for simply.</HeadingTwo>
                 <p className="faq-para">A little everyday care helps natural materials age beautifully.</p>
                 <Accordion items={faqItems} />
             </Container>
         </section>
         {/* FAQ Section end */}
+
+        {/* Contact Section start */}
+        <section className="ct-sect sect-padding silver-bg">
+            <Container>
+                <HeadingEyebrow>SOMETHING UNIQUELY YOURS</HeadingEyebrow>
+                <HeadingTwo>Have a piece in mind?</HeadingTwo>
+                <p className="faq-para">Let’s make it together. Tell us what you’re imagining.</p>
+                <Link to="/contact" className="common-btn ct-btn">Start a conversation</Link>
+            </Container>
+        </section>
+        {/* Contact Section end */}
+        
         </>
     )
 }

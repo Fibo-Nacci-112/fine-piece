@@ -1,5 +1,6 @@
 import { BrowserRouter, Routes, Route } from 'react-router';
 import Header from './components/Header';
+import Footer from './components/Footer'
 import Home from './pages/Home';
 import './App.css';
 import './components/components.css';
@@ -15,10 +16,9 @@ function App() {
 
       <Routes>
         <Route path="/" element={<Home />} />
-        {/* <Route path="/products" element={<Products />} /> */}
-        {/* <Route path="/contact" element={<Contact />} /> */}
-        {/* <Route path="*" element={<NotFound />} /> */}
       </Routes>
+
+      <Footer/>
     </BrowserRouter>
   );
 }

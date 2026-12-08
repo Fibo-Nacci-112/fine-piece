@@ -1,3 +1,54 @@
+/* Section common */
+.sect-padding {
+    padding: 48px 0;
+}
+
+.silver-bg {
+    background-color: #E8E8DE;
+}
+
+.common-btn {
+    font-size: 1.4rem;
+    color: var(--text-white-primary);
+    background-color: var(--link-primary);
+    padding: 17px 40px 17px 16px;
+    display: block;
+    position: relative;
+}
+
+.common-btn::after {
+    content: "";
+    width: 24px;
+    height: 24px;
+    background-image: url(../assets/icons/arrow-up-right-white.svg);
+    background-repeat: no-repeat;
+    background-size: contain;
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.common-link {
+    color: var(--link-primary);
+    position: relative;
+    padding-right: 20px;
+    width: fit-content;
+}
+
+.common-link::after {
+    content: "";
+    height: 14px;
+    width: 14px;
+    background-image: url(../assets/icons/arrow-up-right.svg);
+    background-repeat: no-repeat;
+    background-size: contain;
+    position: absolute;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+}
+/* Section common */
 
 /* MV start */
 .mv-sect {
@@ -56,27 +107,8 @@
     margin-bottom: 28px;
 }
 
-.mv-btn {
-    font-size: 1.4rem;
-    color: var(--text-white-primary);
-    background-color: var(--link-primary);
-    padding: 17px 40px 17px 16px;
-    display: block;
+.common-btn.mv-btn {
     max-width: 250px;
-    position: relative;
-}
-
-.mv-btn::after {
-    content: "";
-    width: 24px;
-    height: 24px;
-    background-image: url(../assets/icons/arrow-up-right-white.svg);
-    background-repeat: no-repeat;
-    background-size: contain;
-    position: absolute;
-    right: 10px;
-    top: 50%;
-    transform: translateY(-50%);
 }
 
 .mv-bottom {
@@ -99,11 +131,6 @@
 }
 /* MV end */
 
-/* Section common */
-.sect-padding {
-    padding: 48px 0;
-}
-/* Section common */
 
 /* Products section start */
 
@@ -119,26 +146,6 @@
     flex-direction: column;
     justify-content: space-between;
     gap: 22px;
-}
-
-.view-all-btn {
-    color: var(--link-primary);
-    position: relative;
-    padding-right: 16px;
-    width: fit-content;
-}
-
-.view-all-btn::after {
-    content: "";
-    height: 14px;
-    width: 14px;
-    background-image: url(../assets/icons/arrow-up-right.svg);
-    background-repeat: no-repeat;
-    background-size: contain;
-    position: absolute;
-    right: 0;
-    top: 50%;
-    transform: translateY(-50%);
 }
 
 .products-grid {
@@ -188,8 +195,28 @@
 }
 /* Products section start */
 
+/* Space section start */
+.space-small-ttl {
+    font-size: 2.8rem;
+    color: #292D25;
+    margin-top: 32px;
+}
+
+.space-para {
+    color: #737366;
+    margin-top: 20px;
+    margin-bottom: 28px;
+}
+/* Space section end */
+
 /* FAQ section start */
 .faq-para {
     margin: 22px 0 32px;
 }
 /* FAQ section end */
+
+/* Contact section start */
+.common-btn.ct-btn {
+    max-width: 340px;
+}
+/* Contact section end */
